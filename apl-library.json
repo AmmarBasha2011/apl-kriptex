@@ -1,0 +1,20 @@
+{
+  "name": "kriptex",
+  "package": "kriptex",
+  "version": "1.0.0",
+  "title": "مكتبة kriptex — مكتبة kriptex للغة APL للغة APL",
+  "description": "مكتبة kriptex للغة APL. كلمات عربية للغة APL تلف حزمة kriptex.",
+  "entry": "kriptex_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kriptex"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kriptex"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kriptex"
+}
