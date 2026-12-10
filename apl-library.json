@@ -3,7 +3,7 @@
  "package": "kriptex",
  "version": "1.0.0",
  "title": "مكتبة kriptex للغة APL",
- "description": "مكتبة kriptex للغة APL. كلمات عربية للغة APL تلف حزمة kriptex.",
+ "description": "تشفير النصوص برموز مخصّصة بأسماء عربية: تغيير الرموز وتحميلها.",
  "entry": "kriptex_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
